@@ -1,4 +1,4 @@
-# K–12 Cyber Readiness Toolkit (Beta)
+# K12 Cyber Readiness Toolkit (Beta)
 
 A practical, leadership-focused cybersecurity readiness toolkit for U.S. K–12 public school districts.
 
@@ -12,10 +12,10 @@ It focuses on **real-world K–12 incident patterns**, not vendor hype, fear-bas
 
 ## Beta Notice
 
-🚧 **This toolkit is in BETA.**
+**This toolkit is in BETA.**
 
 That means:
-- Content is intentionally practical and opinionated
+- Content is intentionally practical
 - Language may evolve based on real district use
 - Feedback, issues, and pull requests are welcome
 
@@ -23,7 +23,7 @@ The goal of the beta is to ensure this toolkit reflects **how districts actually
 
 ## What This Toolkit Is
 ✔ Leadership-oriented checklists  
-✔ Grounded in documented K–12 cyber incidents  
+✔ Grounded in documented K12 cyber incidents  
 ✔ Focused on preparedness, resilience, and equity  
 ✔ Designed to be adapted, forked, and improved  
 
