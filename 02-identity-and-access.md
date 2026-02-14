@@ -1,6 +1,6 @@
 # Identity & Access Control Checklist
 
-Most K–12 cyber incidents begin with stolen or misused credentials.
+Most K12 cyber incidents begin with stolen or misused credentials.
 
 ## Staff Accounts
 - [ ] MFA enforced for all staff
