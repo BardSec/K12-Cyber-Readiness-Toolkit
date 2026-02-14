@@ -1,6 +1,6 @@
 # Ransomware Readiness Checklist
 
-Ransomware is not a technical problem alone — it is a leadership decision under pressure.
+Ransomware is not a technical problem alone: it is a leadership decision under pressure.
 
 ## Prevention
 - [ ] MFA enforced on all external-facing systems
