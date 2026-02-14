@@ -1,4 +1,4 @@
-# Vendor Risk Management Checklist (K–12)
+# Vendor Risk Management Checklist (K12)
 
 Vendor breaches account for a significant share of student data exposure.
 
