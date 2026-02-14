@@ -1,4 +1,4 @@
-# Executive Cyber Readiness Checklist (K–12)
+# Executive Cyber Readiness Checklist (K12)
 
 This checklist is designed for district leadership — not security specialists.
 
